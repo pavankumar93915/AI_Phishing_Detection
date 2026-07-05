@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fa-solid fa-shield-halved"></i>
+AI Phishing Detection
+</div>
+
+<nav>
+
+<a href="/">Home</a>
+<a href="/scanner">Scanner</a>
+<a href="/history">History</a>
+<a href="/logout">Logout</a>
+
+</nav>
+
+</header>
+
+<div class="hero">
+
+<div style="width:100%;">
+
+<h1>Welcome {{ username }}</h1>
+
+<p>Your AI Cybersecurity Dashboard</p>
+
+<br><br>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-envelope"></i>
+
+<h2>1250</h2>
+
+<p>Total Emails</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+<h2>320</h2>
+
+<p>Phishing Emails</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h2>930</h2>
+
+<p>Safe Emails</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h2>98%</h2>
+
+<p>Accuracy</p>
+
+</div>
+
+</div>
+
+<br><br>
+
+<div class="card">
+
+<h2>Email Detection Statistics</h2>
+
+<canvas id="myChart"></canvas>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+const ctx=document.getElementById('myChart');
+
+new Chart(ctx,{
+
+type:'bar',
+
+data:{
+
+labels:['Safe','Phishing'],
+
+datasets:[{
+
+label:'Emails',
+
+data:[930,320]
+
+}]
+
+}
+
+});
+
+</script>
+
+</body>
+
+</html>

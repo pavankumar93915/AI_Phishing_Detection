@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Phishing Detection</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <i class="fas fa-shield-halved"></i>
+        AI Phishing Detection
+    </div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/login">Login</a>
+        <a href="/register">Register</a>
+        <a href="/scanner">Scanner</a>
+        <a href="/dashboard">Dashboard</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="left">
+
+        <h1>Protect Your Inbox With AI</h1>
+
+        <p>
+            Detect phishing emails instantly using Artificial Intelligence,
+            Machine Learning and Cybersecurity technologies.
+        </p>
+
+        <a href="/scanner">
+            <button class="btn">Start Scanning</button>
+        </a>
+
+    </div>
+
+    <div class="right">
+
+        <i class="fas fa-shield-virus shield"></i>
+
+    </div>
+
+</section>
+
+<section class="cards">
+
+    <div class="card">
+        <i class="fas fa-envelope"></i>
+        <h2>Email Scanner</h2>
+        <p>Detect malicious emails instantly.</p>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-brain"></i>
+        <h2>AI Detection</h2>
+        <p>Machine learning powered predictions.</p>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-lock"></i>
+        <h2>Secure</h2>
+        <p>Protect your personal information.</p>
+    </div>
+
+</section>
+
+<footer>
+
+© 2026 AI Powered Phishing Detection System
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

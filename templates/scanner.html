@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Email Scanner</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fa-solid fa-shield-halved"></i>
+AI Phishing Detection
+</div>
+
+<nav>
+<a href="/">Home</a>
+<a href="/dashboard">Dashboard</a>
+<a href="/history">History</a>
+<a href="/logout">Logout</a>
+</nav>
+
+</header>
+
+<div class="hero">
+
+<div class="container">
+
+<h2>
+<i class="fa-solid fa-envelope-open-text"></i>
+AI Email Scanner
+</h2>
+
+<br>
+
+<form method="POST">
+
+<textarea
+name="email"
+rows="10"
+cols="60"
+placeholder="Paste the email content here..."
+required></textarea>
+
+<br><br>
+
+<button class="btn" type="submit">
+<i class="fa-solid fa-magnifying-glass"></i>
+Scan Email
+</button>
+
+</form>
+
+<br>
+
+{% if prediction %}
+
+<div class="card">
+
+<h2>Scan Result</h2>
+
+<h1>{{ prediction }}</h1>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</div>
+
+</body>
+
+</html>
